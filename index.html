@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySphere</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+    }
+    header {
+      padding: 22px;
+      background: #17243a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { margin: 0; color: #69b7ff; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+    }
+    .hero h2 { font-size: 38px; }
+    .hero p { color: #b9c6d8; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 20px;
+      padding: 25px;
+    }
+    .card {
+      background: #1d2b43;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+    }
+    .card a {
+      display: inline-block;
+      background: #318ce7;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #aab8ca;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StudySphere</h1>
+    <nav>
+      <a href="#study">Study</a>
+      <a href="#games">Games</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to StudySphere!</h2>
+    <p>Learn, explore and play in one place.</p>
+  </section>
+
+  <section class="cards" id="study">
+    <div class="card">
+      <h2>📚 Study Zone</h2>
+      <p>Explore learning resources.</p>
+      <a href="#games">Explore</a>
+    </div>
+    <div class="card">
+      <h2>🧠 Brain Training</h2>
+      <p>Challenge your knowledge.</p>
+      <a href="#games">Explore</a>
+    </div>
+    <div class="card" id="games">
+      <h2>🎮 Game Zone</h2>
+      <p>Discover browser games.</p>
+      <a href="https://itch.io/games/html5" target="_blank" rel="noopener">Explore games</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 StudySphere
+  </footer>
+</body>
+</html>
